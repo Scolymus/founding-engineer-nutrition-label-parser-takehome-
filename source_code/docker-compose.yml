@@ -1,0 +1,61 @@
+services:
+  api:
+    build: .
+    command: uvicorn kensai.app:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8080:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./src:/app/src
+      - ../output:/app/output
+      - ../Sample_images:/app/Sample_images
+
+    depends_on:
+      qwen:
+        condition: service_healthy
+        required: false
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+  runner:
+    build: .
+    command: kensai-run-samples
+    environment:
+      - KENSAI_API_URL=http://api:8000/v1/process
+      - KENSAI_IMAGES_DIR=/app/Sample_images
+    env_file:
+      - .env
+    volumes:
+      - ../output:/app/output
+      - ../Sample_images:/app/Sample_images
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: "no"
+
+  qwen:
+    profiles: ["qwen"]
+    image: ollama/ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    entrypoint: >
+      /bin/sh -c "ollama serve &
+      sleep 10 &&
+      ollama pull qwen2.5vl:7b &&
+      wait"
+
+volumes:
+  ollama_data:

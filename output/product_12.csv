@@ -1,0 +1,11 @@
+name,canonical_name,value,unit,per_serving,per_100g
+Energy,ENERC,10,kcal,10,
+Cholesterol,CHOLE,<5,mg,<5,
+Total Fat,FAT,,g,,
+DHA,DHA,,g,,
+Salt,NACL,<0.01,g,<0.01,
+Total Omega-3 Fatty Acids,Total Omega-3 Fatty Acids,1,g,1,
+Vitamin E (as d-alpha tocopherol),Vitamin E (as d-alpha tocopherol),15,mg,15,
+*Monounsaturates,*Monounsaturates,0.1,g,0.1,
+*Polyunsaturates,*Polyunsaturates,0.9,g,0.9,
+Rosemary Extract (Rosmarinus officinalis),Rosemary Extract (Rosmarinus officinalis),5,mg,5,
