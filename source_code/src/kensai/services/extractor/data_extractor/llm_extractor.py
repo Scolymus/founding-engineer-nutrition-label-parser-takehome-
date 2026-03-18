@@ -8,13 +8,12 @@ from kensai.core import logger
 from kensai.libraries.llm import LlmChatMessage, LlmMessageRole, LlmModel, LlmRequestOptions
 from kensai.libraries.llm.base import BaseProvider
 from kensai.schemas.extraction import ContentType, ExtractionResult
-
-from .prompts import PROMPT_MIXED, PROMPT_PARAGRAPH, PROMPT_TABLE
+from .prompts import prompt_table, prompt_paragraph, prompt_mixed
 
 _PROMPT_MAP = {
-    ContentType.TABLE: PROMPT_TABLE,
-    ContentType.PARAGRAPH: PROMPT_PARAGRAPH,
-    ContentType.MIXED: PROMPT_MIXED,
+    ContentType.TABLE: prompt_table,
+    ContentType.PARAGRAPH: prompt_paragraph,
+    ContentType.MIXED: prompt_mixed,
 }
 
 
@@ -42,5 +41,5 @@ class LlmExtractor:
         return ExtractionResult.model_validate_json(response.raw_response)
 
     def _build_messages(self, content_type: ContentType, text: str) -> list[LlmChatMessage]:
-        prompt = _PROMPT_MAP[content_type].format(text=text)
+        prompt = _PROMPT_MAP[content_type](text)
         return [LlmChatMessage(role=LlmMessageRole.USER, content=prompt)]

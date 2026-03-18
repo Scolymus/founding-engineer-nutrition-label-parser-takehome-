@@ -1,15 +1,15 @@
-name,canonical_name,value,unit,per_serving,per_100g
-Energy,ENERC,42,kJ,42 kJ 10 kcal,
-Energy,ENERC,10,kcal,10,
-Total Fat,FAT,1.1,g,1.1,
-Of which Saturates,Of which Saturates,0.1,g,0.1,
-Of which Monounsaturates,Of which Monounsaturates,0.1,g,0.1,
-Of which Polyunsaturates,Of which Polyunsaturates,0.9,g,0.9,
-Cholesterol,CHOLE,5,mg,<5,
-Salt,NACL,0.01,g,<0.01,
-Total Omega-3 Fatty Acids,Total Omega-3 Fatty Acids,900,mg,900,
-EPA (Eicosapentaenoic Acid) (rTG form),EPA (Eicosapentaenoic Acid) (rTG form),500,mg,500,
-DHA (Docosahexaenoic Acid) (rTG form),DHA (Docosahexaenoic Acid) (rTG form),250,mg,250,
-Other Omega-3s,Other Omega-3s,150,mg,150,
-Vitamin E (as d-alpha tocopherol),Vitamin E (as d-alpha tocopherol),15,mg,15,
-Rosemary Extract (Rosmarinus officinalis),Rosemary Extract (Rosmarinus officinalis),5,mg,5,
+name,canonical_name,value,unit,per_serving,per_100g,percentage_of_daily_value
+Energy,ENERC,600,kJ,42,,0.5%
+Energy,ENERC,600,kcal,10,,0.5%
+Total Fat,FAT,66,g,1.1,,1.6%
+Of which Saturates,Of which Saturates,<6,g,<0.1,,<0.5%
+Of which Monounsaturates,Of which Monounsaturates,6,g,0.1,,
+Of which Polyunsaturates,Of which Polyunsaturates,54,g,0.9,,
+Cholesterol,CHOLE,<300,mg,<5,,<1.7%
+Salt,NACL,<0.6,g,<0.01,,<0.16%
+Total Omega-3 Fatty Acids,Total Omega-3 Fatty Acids,54000,mg,900,,
+EPA (Eicosapentaenoic Acid) (rTG form),EPA (Eicosapentaenoic Acid) (rTG form),30000,mg,500,,
+DHA (Docosahexaenoic Acid) (rTG form),DHA (Docosahexaenoic Acid) (rTG form),15000,mg,250,,
+Other Omega-3s,Other Omega-3s,9000,mg,150,,
+Vitamin E (as d-alpha tocopherol),Vitamin E (as d-alpha tocopherol),900,mg,15,,125%
+Rosemary Extract (Rosmarinus officinalis),Rosemary Extract (Rosmarinus officinalis),300,mg,5,,

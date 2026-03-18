@@ -1,5 +1,5 @@
-name,canonical_name,value,unit,per_serving,per_100g
-Fischöl-Konzentrat,Fischöl-Konzentrat,1000,mg,1000,
-davon EPA,davon EPA,330,mg,330,
-davon DHA,davon DHA,220,mg,220,
-Vitamin E,VITE,5,mg,5,
+name,canonical_name,value,unit,per_serving,per_100g,percentage_of_daily_value
+Fischol-Konzentrat,Fischol-Konzentrat,1000,mg,1000,,
+davon EPA,davon EPA,330,mg,330,,
+davon DHA,davon DHA,220,mg,220,,
+Vitamin E,VITE,5,mg,5,,

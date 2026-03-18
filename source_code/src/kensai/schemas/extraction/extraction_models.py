@@ -39,9 +39,10 @@ class NutrientRow(BaseModel):
     name: str = Field(description="Nutrient name as it appears on the label")
     canonical_name: str | None = Field(default=None, description="Normalised INFOODS canonical name")
     value: str | None = Field(default=None, description="Numeric value or non-numeric token (e.g. 'trace', '<5'); null for category headers")
-    unit: str = Field(description="Unit of measurement (g, mg, µg, kcal, %DV, …)")
+    unit: str = Field(description="Unit of measurement (g, mg, µg, kcal, IU, …). Cannot be percentage (%).")
     per_serving: str | None = Field(default=None, description="Value per serving if present")
     per_100g: str | None = Field(default=None, description="Value per 100 g/ml if present")
+    percentage_of_daily_value: str | None = Field(default=None, description="Percentage of daily value if present")
 
 
 class ExtractionResult(BaseModel):

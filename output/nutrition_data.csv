@@ -1,0 +1,68 @@
+product_image,nutrient_name_raw,nutrient_name_standard,amount,unit,per_serving,percentage_of_daily_value
+product_01.png,Vitamin B12,VITB12,1000,mcg,1000,40000%
+product_01.png,Vitamin D3,VITD,2000,IU,2000,1000%
+product_01.png,Lion's Mane Mushroom Extract,Lion's Mane Mushroom Extract,600,mg,600,
+product_01.png,Ashwagandha,Ashwagandha,300,mg,300,
+product_01.png,L-Theanine,L-Theanine,150,mg,150,
+product_01.png,Bacopa,Bacopa,200,mg,200,
+product_01.png,Guarana,Guarana,100,mg,100,
+product_03.png,Shiitake Mushroom,Shiitake Mushroom,103,mg,103,
+product_03.png,Maitake Mushroom,Maitake Mushroom,94,mg,94,
+product_03.png,Elderberry,Elderberry,94,mg,94,
+product_03.png,Ginger,Ginger,50,mg,50,
+product_03.png,Thyme,Thyme,47,mg,47,
+product_03.png,Vitamin C,VITC,75,mg,75,54
+product_09.png,Energy,ENERC,2520,kJ,84,
+product_09.png,Energy,ENERC,600,kcal,20,
+product_09.png,Carbohydrate,CHOCDF,120,g,4,
+product_09.png,Of which sugars,SUGAR,<30,g,<1,
+product_09.png,Salt,NACL,1.125,g,0.0375,
+product_09.png,Potassium,K,3600,mg,120,
+product_09.png,Calcium,CA,900,mg,30,
+product_09.png,Iron,FE,24,mg,0.8,
+product_09.png,Organic Wheat Grass Powder (North America),Organic Wheat Grass Powder (North America),90000,mg,3000,
+product_09.png,Organic Alfalfa Leaf Powder (North America),Organic Alfalfa Leaf Powder (North America),30000,mg,1000,
+product_09.png,Matcha Tea Leaf Powder (Japan),Matcha Tea Leaf Powder (Japan),22500,mg,750,
+product_09.png,Tart Cherry Skin,Tart Cherry Skin,7500,mg,250,
+product_09.png,Organic Jerusalem Artichoke Root Inulin,Organic Jerusalem Artichoke Root Inulin,15000,mg,500,
+product_09.png,Chicory Root,Chicory Root,15000,mg,500,
+product_09.png,Ashwagandha Root Extract (2.5% Withanolides),Ashwagandha Root Extract (2.5% Withanolides),6000,mg,200,
+product_09.png,"Rhodiola Root Extract (3% Rosavins, 2% Salidrosides)","Rhodiola Root Extract (3% Rosavins, 2% Salidrosides)",3000,mg,100,
+product_10.png,Vitamin B12,VITB12,500,µg,500,1000%
+product_10.png,Vitamin B6,VITB6,100000,µg,100000,40000%
+product_10.png,Lion's Mane (Hericium erinaceus),Lion's Mane (Hericium erinaceus),300,mg,300,
+product_10.png,Bacopa (Bacosides 40%),Bacopa (Bacosides 40%),200,mg,200,
+product_10.png,Ginkgo (22% Ginkgolides),Ginkgo (22% Ginkgolides),100,mg,100,
+product_10.png,Ashwagandha,Ashwagandha,85,mg,85,
+product_10.png,L-Carnitine,L-Carnitine,200,mg,200,
+product_10.png,L-Theanine,L-Theanine,100,mg,100,
+product_10.png,Caffeine (as Guarana),Caffeine (as Guarana),20,mg,20,
+product_10.png,Vitamin B6 (as Pyridoxine HCl),Vitamin B6 (as Pyridoxine HCl),20,mg,20,
+product_11.png,Energy,ENERC,600,kJ,42,0.5%
+product_11.png,Energy,ENERC,600,kcal,10,0.5%
+product_11.png,Total Fat,FAT,66,g,1.1,1.6%
+product_11.png,Of which Saturates,Of which Saturates,<6,g,<0.1,<0.5%
+product_11.png,Of which Monounsaturates,Of which Monounsaturates,6,g,0.1,
+product_11.png,Of which Polyunsaturates,Of which Polyunsaturates,54,g,0.9,
+product_11.png,Cholesterol,CHOLE,<300,mg,<5,<1.7%
+product_11.png,Salt,NACL,<0.6,g,<0.01,<0.16%
+product_11.png,Total Omega-3 Fatty Acids,Total Omega-3 Fatty Acids,54000,mg,900,
+product_11.png,EPA (Eicosapentaenoic Acid) (rTG form),EPA (Eicosapentaenoic Acid) (rTG form),30000,mg,500,
+product_11.png,DHA (Docosahexaenoic Acid) (rTG form),DHA (Docosahexaenoic Acid) (rTG form),15000,mg,250,
+product_11.png,Other Omega-3s,Other Omega-3s,9000,mg,150,
+product_11.png,Vitamin E (as d-alpha tocopherol),Vitamin E (as d-alpha tocopherol),900,mg,15,125%
+product_11.png,Rosemary Extract (Rosmarinus officinalis),Rosemary Extract (Rosmarinus officinalis),300,mg,5,
+product_12.png,Energy,ENERC,10,kcal,10,0.5%
+product_12.png,Cholesterol,CHOLE,<5,mg,<5,1.7%
+product_12.png,Total Fat,FAT,,g,,
+product_12.png,DHA,DHA,,mg,,
+product_12.png,Salt,NACL,<0.01,g,<0.01,<0.16%
+product_12.png,Total Omega-3 Fatty Acids,Total Omega-3 Fatty Acids,,mg,,<0.5%
+product_12.png,Vitamin E (as d-alpha tocopherol),Vitamin E (as d-alpha tocopherol),15,mg,15,
+product_12.png,Monounsaturates,FAMS,0.1,g,0.1,
+product_12.png,Polyunsaturates,FAPU,0.9,g,0.9,
+product_12.png,Rosemary Extract (Rosmarinus officinalis),Rosemary Extract (Rosmarinus officinalis),5,mg,5,
+product_13.png,Fischol-Konzentrat,Fischol-Konzentrat,1000,mg,1000,
+product_13.png,davon EPA,davon EPA,330,mg,330,
+product_13.png,davon DHA,davon DHA,220,mg,220,
+product_13.png,Vitamin E,VITE,5,mg,5,

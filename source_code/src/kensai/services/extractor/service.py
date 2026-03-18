@@ -42,6 +42,7 @@ class LabelExtractor:
 
             if docling_output.data_type == ContentType.EMPTY:
                 logger.warning(f"No content extracted from {filename}")
+                self._save_csv(filename, ExtractionResult(product_name="", nutrients=[]))
                 return ProcessResponse(filename=filename, status="empty")
 
             logger.info(f"Docling output for {filename}: {docling_output.full_text()}")
@@ -79,7 +80,7 @@ class LabelExtractor:
         with out_path.open("w", newline="", encoding="utf-8") as fh:
             writer = csv.DictWriter(
                 fh,
-                fieldnames=["name", "canonical_name", "value", "unit", "per_serving", "per_100g"],
+                fieldnames=["name", "canonical_name", "value", "unit", "per_serving", "per_100g", "percentage_of_daily_value"],
             )
             writer.writeheader()
             for row in extraction.nutrients:
